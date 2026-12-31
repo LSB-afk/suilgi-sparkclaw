@@ -31,7 +31,7 @@ jobs:
           mkdir _site
           cp index.html _site/index.html
           LC_ALL=C cat media/part-* > _site/suilgi.mp4
-          echo '477e62ba10bbfe38383a4b15997c45cf23fd9f8edfa408d7881de4c04c72e5b4  _site/suilgi.mp4' | sha256sum -c -
+          echo '3ee232ee163e063f2763411e892bb1eedc25a0ac429ace5feccffbf7f72782bc  _site/suilgi.mp4' | sha256sum -c -
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
